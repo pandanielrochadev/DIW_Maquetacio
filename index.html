@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant els coberts</title>
+
+    <link rel="icon" href="img/favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+</head>
+<body>
+
+    <!-- Seccion navegador -->
+    <header class="header">
+        <nav class="menu">
+            <a href="#nosaltres">Nosaltres</a>
+            <a href="#carta">Carta</a>
+            <a href="#galeria">Galería</a>
+        </nav>
+    </header>
+
+    <!-- Boton fix de reserva -->
+
+    <a href="#reserva" class="boto-reserva">
+        Reservar
+    </a>
+
+
+    <!-- seccion cabecera -->
+
+     <section class="hero">
+        <img src="img/header.png" alt="Restaurant els coberts">
+
+        <div class="hero-text">
+            <h1>Restaurant <strong>els coberts</strong></h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+        </div>
+     </section>
+
+
+     <!-- Seccion Sobre nosotros -->
+
+     <section class="nosaltres" id="nosaltres">
+        <h2>Sobre nosaltres</h2>
+
+        <div class="nosaltres-container">
+            
+            <div class="nosaltres-item">
+
+                <img src="img/sobre-nosaltres-interior-restaurant.png" alt="Interior del restaurant">
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui laboriosam labore culpa, veritatis voluptatibus cum nam necessitatibus, nisi voluptate provident sequi pariatur. Ut, nobis quasi.
+                </p>
+
+                
+            </div>
+
+            <div class="nosaltres-item-reverse">
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, necessitatibus! Itaque tempore laboriosam alias quos perspiciatis minima distinctio facere. Harum explicabo eveniet eum reprehenderit nam?
+                </p>
+               
+                <img src="img/sobre-nosaltres-menjar-restaurant.png" alt="Menjar del restaurant">
+
+            </div>
+
+        </div>
+
+     </section>
+
+
+     <!-- Seccion Carta-->
+
+     <section class="carta" id="carta">
+        
+        <h2>Carta</h2>
+
+        <div class="carta-container">
+
+            <div class="carta-titol">Menú</div>
+
+            <aside class="menu-numero menu1">
+                <p>Menú 1</p>
+            </aside>
+
+            
+            <article class="contingut contingut1">
+                <h3>Contingut</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. At laboriosam ipsa reiciendis quaerat sint eum, illo saepe mollitia in. Non numquam harum rem. Dolorum saepe ea nisi dolores ex exercitationem nulla voluptate fugit deserunt vel.
+                </p>
+
+            </article>
+
+            <article class="plat plat1">
+                <img src="img/carta-pasta.png" alt="Plat de pasta">
+
+                <p>Pasta</p>
+            </article>
+
+            <article class="plat plat2">
+                <img src="img/carta-entrants.png" alt="Plat d'entrants">
+
+                <p>Entrants</p>
+            </article>
+
+
+
+            <aside class="menu-numero menu2">
+                <p>Menú 2</p>
+            </aside>
+
+            <article class="contingut contingut2">
+                <h3>Contingut</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus corporis suscipit quis explicabo nam recusandae voluptatum magnam est rem eius pariatur repellat autem sapiente, quasi dolor iusto aut aspernatur ut.    
+                </p>
+
+            </article>
+
+
+            <article class="plat plat3">
+                <img src="img/carta-amanida.png" alt="Plat d'amanida">
+
+                <p>Amanida</p>
+            </article>
+
+            <article class="plat plat4">
+                <img src="img/carta-peix.png" alt="Plat de peix">
+
+                <p>Peix</p>
+            </article>
+
+        </div>
+
+     </section>
+
+
+     <!-- Seccion Galeria -->
+
+     <section class="galeria" id="galeria">
+        <h2>Galeria d'imatges</h2>
+
+        <div class="galeria-container">
+            <img src="img/galeria-01.png" alt="Interior restaurant 1">
+            <img src="img/galeria-02.png" alt="Interior restaurant 2">
+            <img src="img/galeria-03.png" alt="Interior restaurant 3">
+            <img src="img/galeria-04.png" alt="Interior restaurant 4">
+            <img src="img/galeria-05.png" alt="Interior restaurant 5">
+            <img src="img/galeria-06.png" alt="Interior restaurant 6">
+            <img src="img/galeria-07.png" alt="Interior restaurant 7">
+            <img src="img/galeria-08.png" alt="Interior restaurant 8">
+        </div>
+
+     </section>
+
+
+     <!-- Seccion reserva-->
+
+    <section class="reserva" id="reserva">
+
+        <h2>Reserva</h2>
+
+        <form class="formulari-reserva">
+
+           <div class="camp-formulari">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom">
+           </div>
+
+           <div class="camp-formulari">
+                <label for="persones">Número de persones</label>
+                <input type="number" id="persones" name="persones">
+           </div>
+
+           <div class="camp-formulari">
+                <label for="data">Data</label>
+                <input type="date" id="data" name="data">
+           </div>
+
+           <div class="camp-formulari">
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" name="hora">
+           </div>
+
+           <div class="camp-formulari">
+                <label for="descripcio">Descripció</label>
+                
+                <textarea name="descripcio" id="descripcio" rows="6"></textarea>
+           </div>
+
+           <button type="submit">Reservar</button>
+
+        </form>
+
+    </section>
+ 
+
+    <!-- seccion pie de pagina -->
+
+    <footer class="footer">
+        <div class="footer-contacte">
+
+            <div class="footer-info">
+                   
+                <div class="contacte-item">
+                    <span class="material-symbols-outlined">
+                        mail
+                    </span>
+
+                    <p>exemple@exemple.com</p>
+                </div>
+
+                <div class="contacte-item">
+                    <span class="material-symbols-outlined">
+                        call
+                    </span>
+
+                    <p>99999999</p>
+                </div>
+            </div>
+
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="Logotipo del restaurant">
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

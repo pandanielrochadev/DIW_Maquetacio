@@ -1,0 +1,371 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* variables css */
+:root {
+    --color-principal: #000000;
+    --color-secundari: #ffffff;
+    --espai-base: 1rem;
+}
+
+/* Cuerpo de la pagina */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    padding-top: 4rem;
+}
+
+/* Menu superior fijo */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-secundari);
+    border: 0.0625rem solid var(--color-principal);
+    z-index: 10;
+}
+
+/* Navegacion flex */
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: var(--espai-base);
+    flex-wrap: wrap;
+
+}
+
+/* Enlaces del menu */
+.menu a {
+    color: var(--color-principal);
+    text-decoration: none;
+    border: 0.0625rem solid var(--color-principal);
+    padding: 0.4rem 1rem;
+    font-size: 1rem;
+}
+
+/* Hover del menú */
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* boton fijo de reserva */
+.boto-reserva {
+    position: fixed;
+
+    bottom: 3.5rem;
+    right: 1.5rem;
+
+    background-color: var(--color-secundari);
+    color: var(--color-principal);
+
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border: 0.0625rem solid black;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    z-index: 20;
+}
+
+/* Hover del boton reserva */
+.boto-reserva:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    position: relative;
+    width: 100%; 
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+/* titulos de secciones */
+
+.nosaltres h2,
+.carta h2,
+.galeria h2,
+.reserva h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* seccion nosaltres ------------------------------------------------*/
+.nosaltres {
+    padding: 4rem 10%;
+}
+
+/* Contenidor nosaltres */
+.nosaltres-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Cada fila de nosaltres */
+.nosaltres-item,
+.nosaltres-item-reverse {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/*img de nosaltres */
+.nosaltres-item img,
+.nosaltres-item-reverse img {
+    width: 12rem;
+    border-radius: 1rem;
+}
+
+/* Textos de nosaltres */
+.nosaltres-item p,
+.nosaltres-item-reverse p {
+    flex: 1;
+    border: 0.0625rem solid black;
+    padding: 1rem;
+
+}
+
+/* Seccion carta --------------------------------------------------*/
+
+.carta {
+    padding: 4rem 10%;
+}
+
+.carta-container {
+    display: grid;
+    grid-template-columns: 6rem 1fr 1fr;
+
+    grid-template-areas: 
+        "titol titol titol"
+        "menu1 contingut1 contingut1"
+        "menu1 plat1 plat2"
+        "menu2 contingut2 contingut2"
+        "menu2 plat3 plat4";
+    gap: 2rem;
+
+}
+
+.carta-titol {
+    grid-area: titol;
+    border: 0.0625rem solid var(--color-principal);
+    border-radius: 0.8rem;
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.menu1 {
+    grid-area: menu1;
+}
+
+.menu2 {
+    grid-area: menu2;
+}
+
+.contingut1 {
+    grid-area: contingut1;
+}
+
+.contingut2 {
+    grid-area: contingut2;
+}
+
+.plat1 {
+    grid-area: plat1;
+}
+
+.plat2 {
+    grid-area: plat2;
+}
+
+.plat3 {
+    grid-area: plat3;
+}
+
+.plat4 {
+    grid-area: plat4;
+}
+
+.menu-numero {
+    border: 0.0625rem solid var(--color-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.contingut h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.contingut p {
+    line-height: 1.5;
+}
+
+.plat {
+    position: relative;
+}
+
+.plat img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 1rem;
+}
+
+.plat p {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: var(--color-secundari);
+    text-align: center;
+    padding: 0.5rem;
+    border-radius: 0 0 1rem 1rem;
+}
+
+/* seccion Galeria -------------------------------------*/
+
+.galeria {
+    padding: 4rem 10%;
+}
+
+.galeria-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.galeria-container img {
+    width: 14rem;
+    height: 8rem;
+    object-fit: cover;
+    display: block;
+    border: 0.0625rem solid var(--color-principal);
+    padding: 0.2rem;
+}
+
+.galeria-container img:hover {
+    border: 0.2rem solid lightblue;
+
+    filter: brightness(50%);
+}
+
+.galeria-container img:nth-child(1),
+.galeria-container img:nth-child(4),
+.galeria-container img:nth-child(5),
+.galeria-container img:nth-child(8) {
+    filter: brightness(60%);
+}
+
+/* Seccion Reserva -------------------------------*/
+
+.reserva {
+    padding: 4rem 10%;
+}
+
+.formulari-reserva {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 2rem;
+}
+
+.camp-formulari:last-of-type {
+    grid-column: 1/3;
+}
+
+.camp-formulari {
+    display: flex;
+    flex-direction: column;
+}
+
+.camp-formulari label {
+    margin-bottom: 0.3rem;
+}
+
+.camp-formulari input,
+.camp-formulari textarea {
+    width: 100%;
+    padding: 0.4rem;
+    border: 0.0625rem solid var(--color-principal);
+    font-size: 1rem;
+}
+
+.formulari-reserva button {
+    grid-column: 1/3;
+    justify-self: end;
+    padding: 0.8rem 1.5rem;
+    border: 0.0625rem solid var(--color-principal);
+    background-color: var(--color-secundari);
+    cursor: pointer;
+}
+
+.formulari-reserva button:hover {
+    color: var(--color-secundari);
+    background-color: var(--color-principal);
+}
+
+/* Footer -----------------------*/
+
+.footer {
+    padding: 0.5rem 2%;
+    border-top: 0.0625rem solid var(--color-principal);
+}
+
+.footer-contacte {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+}
+
+.contacte-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-right: 3rem;
+}
+
+.contacte-item span {
+    font-size: 1.8rem;
+}
+
+.footer-logo img {
+    width: 2rem;
+    height: auto;
+    display: block;
+    border-radius: 50%;
+}
+
+.footer p {
+    font-size: 0.8rem;
+}
