@@ -262,8 +262,8 @@ body {
 }
 
 .galeria-container img {
-    width: 14rem;
-    height: 8rem;
+    width: 23%;
+    height: 7rem;
     object-fit: cover;
     display: block;
     border: 0.0625rem solid var(--color-principal);
@@ -369,3 +369,280 @@ body {
 .footer p {
     font-size: 0.8rem;
 }
+
+html {
+    scroll-padding: 2rem;
+}
+
+/* ======================================= 
+
+Responsive tablet 768px
+
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* titulos de secciones */
+
+    .nosaltres h2,
+    .carta h2,
+    .galeria h2,
+    .reserva h2 {
+        font-size: 2.1rem;
+        margin-bottom: 1.4rem;
+        text-align: center;
+    }
+
+
+    /* Seccion Menu --------------*/
+
+    .menu {
+        justify-content: center;
+    }
+
+    .menu a {
+        width: 8rem;
+        text-align: center;
+    }
+
+    .hero-text {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .hero-text h1 {
+        font-size: 1.2rem;
+    }
+
+    .hero-text p {
+        font-size: 0.8rem;
+    }
+
+    /* seccion Nosaltres --------------*/
+
+    .nosaltres-item {
+        flex-direction: column;
+    }
+
+    .nosaltres-item img {
+        width: 100%;
+        height: 12rem;
+        object-fit: cover;
+    }
+
+    .nosaltres-item-reverse {
+        flex-direction: row-reverse;
+    }
+
+    .nosaltres-item-reverse img {
+        width: 12rem;
+    }
+
+    /* seccion carta ------------*/
+
+    .carta-container {
+        grid-template-columns: 4rem 1fr;
+        grid-template-areas: 
+            "titol titol"
+            "menu1 contingut1"
+            "menu1 plat1"
+            "menu1 plat2"
+            "menu2 contingut2"
+            "menu2 plat3"
+            "menu2 plat4";
+        gap: 1rem;
+    }
+
+    .plat img {
+        height: 8rem;
+    }
+
+    .carta-titol {
+        font-size: 1.2rem;
+        padding: 0.6rem;
+    }
+
+    .contingut h3 {
+        font-size: 1.2rem;
+    }
+
+    .contingut p {
+        font-size: 0.8rem;
+    }
+
+    /* Seccion Galeria -------------------- */
+
+    .galeria-container {
+        gap: 1rem;
+    }
+
+    .galeria-container img {
+        width: 45%;
+        height: 8rem;
+    }
+
+    /* Seccion reserva ------------*/
+
+    .formulari-reserva button {
+        width: 100%;
+    }
+
+    /* Seccion Footer ------------------*/
+
+    .footer-contacte {
+        justify-content: center;
+    }
+
+    .footer-logo {
+        display: none;
+    }
+
+    .footer-info {
+        gap: 2rem;
+    }
+
+}
+
+/* ======================================= 
+
+Responsive mobil 576px
+
+========================================== */
+
+@media (max-width: 576px) {
+
+    body {
+        padding-top: 8.2rem;
+    }
+
+    .nosaltres h2,
+    .carta h2,
+    .galeria h2,
+    .reserva h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1.4rem;
+        text-align: center;
+    }
+
+
+    /* Secion menu ------------*/
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu a {
+        width: 8rem;
+        text-align: center;
+        font-size: 0.8rem;
+    }
+
+    /* boton reservar --------------*/
+
+    .boto-reserva {
+        font-size: 0.8rem;
+    }
+    
+
+    /* Hero -----------------------------*/
+
+    .hero-text {
+        display: none;
+    }
+
+    /* Seccion nosaltres-------------------------------*/
+
+    .nosaltres {
+        padding: 3rem 5%;
+    }
+
+    .nosaltres-item,
+    .nosaltres-item-reverse {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nosaltres-item-reverse {
+        flex-direction: column-reverse;
+    }
+
+    .nosaltres-item img,
+    .nosaltres-item-reverse img {
+        width: 100%;
+        height: 8rem;
+        object-fit: cover;
+    }
+
+    .nosaltres-item p,
+    .nosaltres-item-reverse p {
+        width: 100%;
+        font-size: 0.8rem;
+    }
+
+    /* Seccion carta ---------------*/
+
+    .carta {
+        padding: 3rem 5%;
+    }
+
+    .carta-container {
+        grid-template-columns: 1fr;
+
+        grid-template-areas: 
+            "menu1"
+            "contingut1"
+            "plat1"
+            "plat2"
+            "menu2"
+            "contingut2"
+            "plat3"
+            "plat4";
+
+        gap: 1rem;
+    }
+
+    .carta-titol {
+        display: none;
+    }
+
+    .menu-numero {
+        padding: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .contingut h3 {
+        font-size: 1.2rem;
+    }
+
+    .contingut p {
+        font-size: 0.8rem;
+    }
+
+    /* Seciion galeria ------------*/
+
+    .galeria {
+        padding: 3rem 5%;
+    }
+
+    .galeria-container img {
+        width: 100%;
+        height: 10rem;
+    }
+
+    /* Seccion reserva -------------*/
+
+    .reserva {
+        padding: 4rem 5%;
+    }
+
+    .formulari-reserva {
+        gap: 1rem 2rem;
+    }
+
+    html {
+        scroll-padding: 7rem;
+    }
+
+}
+
