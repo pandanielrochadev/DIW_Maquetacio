@@ -149,22 +149,59 @@
 
      <!-- Seccion Galeria -->
 
-     <section class="galeria" id="galeria">
+    <section class="galeria" id="galeria">
         <h2>Galeria d'imatges</h2>
 
         <div class="galeria-container">
-            <img src="img/galeria-01.png" alt="Interior restaurant 1">
-            <img src="img/galeria-02.png" alt="Interior restaurant 2">
-            <img src="img/galeria-03.png" alt="Interior restaurant 3">
-            <img src="img/galeria-04.png" alt="Interior restaurant 4">
-            <img src="img/galeria-05.png" alt="Interior restaurant 5">
-            <img src="img/galeria-06.png" alt="Interior restaurant 6">
-            <img src="img/galeria-07.png" alt="Interior restaurant 7">
-            <img src="img/galeria-08.png" alt="Interior restaurant 8">
+            <div class="galeria-item">
+                <img src="img/galeria-01.png" alt="Interior restaurant 1">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-02.png" alt="Interior restaurant 2">
+            </div>    
+            <div class="galeria-item">
+                <img src="img/galeria-03.png" alt="Interior restaurant 3">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-04.png" alt="Interior restaurant 4">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-05.png" alt="Interior restaurant 5">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-06.png" alt="Interior restaurant 6">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-07.png" alt="Interior restaurant 7">
+            </div>
+            <div class="galeria-item">
+                <img src="img/galeria-08.png" alt="Interior restaurant 8">
+            </div>
         </div>
 
-     </section>
+    </section>
 
+
+    <!-- Seccio Video -->
+
+    <section class="videos" id="videos">
+        <h2>Video del Restaurant</h2>
+
+        <div class="video-container">
+            <video id="videoRestaurant" muted>
+                <source src="video/video-restaurant.mp4" type="video/mp4">
+                El teu navegador no suporta el vídeo.
+            </video>
+
+            <div class="video-controls">
+                <span class="material-symbols-outlined" onclick="playVideo()">play_circle</span>
+                <span class="material-symbols-outlined" onclick="pauseVideo()">pause_circle</span>
+                <span class="material-symbols-outlined" onclick="activarVolum()">volume_up</span>
+                <span class="material-symbols-outlined" onclick="silenciarVideo()">volume_off</span>
+            </div>
+        </div>
+
+    </section>
 
      <!-- Seccion reserva-->
 
@@ -238,6 +275,49 @@
         </div>
 
     </footer>
+
+    <!-- Funcions JavaScript per controlar el vídeo i el menú scroll -->
+
+    <script>
+        var videoRestaurant = document.getElementById("videoRestaurant");
+
+        var header = document.querySelector(".header");
+
+        function playVideo() {
+            videoRestaurant.play();
+        }
+
+        function pauseVideo() {
+            videoRestaurant.pause();
+        }
+
+        function activarVolum() {
+            videoRestaurant.muted = false;
+        }
+
+        function silenciarVideo() {
+            videoRestaurant.muted = true;
+        }
+
+
+        window.onscroll = function() {
+
+            if(document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+
+                header.classList.add("header-scroll");
+
+            } else {
+
+                header.classList.remove("header-scroll");
+            }
+
+            if (videoRestaurant.getBoundingClientRect().top < window.innerHeight) {
+                
+                videoRestaurant.play();
+            }
+
+        }
+    </script>
 
 </body>
 
